@@ -1,0 +1,10 @@
+{
+  "name": "DSP is Fun",
+  "description": "Interactive digital signal processing and signals & systems laboratory featuring multi-waveform generation, signal mixing & modulation, Fourier Series harmonic synthesis & Gibbs phenomenon animation, FIR digital filtering, ADC quantization, and cross-correlation.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
