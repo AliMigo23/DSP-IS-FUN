@@ -190,7 +190,7 @@ export const PrintableDesignSheet: React.FC<PrintableDesignSheetProps> = ({
       <div className="border-t border-slate-300 pt-2 flex items-center justify-between text-[10px] text-slate-600">
         <span>DSP is Fun · Middle Technical University</span>
         <span>
-          Designed & Developed by Ali Mushtaq Abbas / Supervised by Dr. Aws Basil
+          Designed & Developed by Ali Mushtaq Abbas
         </span>
       </div>
     </div>

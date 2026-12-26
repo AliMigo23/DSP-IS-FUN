@@ -204,7 +204,7 @@ export function exportCanvasesToWhitePng(options: {
   );
   ctx.textAlign = 'right';
   ctx.fillText(
-    'Designed & Developed by Ali Mushtaq Abbas / Supervised by Dr. Aws Basil',
+    'Designed & Developed by Ali Mushtaq Abbas',
     baseWidth - paddingX,
     totalHeight - 16
   );

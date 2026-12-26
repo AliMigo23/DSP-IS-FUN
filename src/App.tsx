@@ -1400,7 +1400,7 @@ export default function App() {
           <div className="max-w-[1600px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
             <span>Undergraduate Signals & Systems and DSP Laboratory · Middle Technical University</span>
             <span className="font-semibold text-emerald-700 dark:text-emerald-400">
-              Designed & Developed by Ali Mushtaq Abbas / Supervised by Dr. Aws Basil
+              Designed & Developed by Ali Mushtaq Abbas
             </span>
           </div>
         </footer>
